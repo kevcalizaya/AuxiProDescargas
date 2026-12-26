@@ -1,9 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minima": "1.0.0",
   "apk": "https://github.com/kevcalizaya/AuxiProDescargas/releases/latest/download/auxipro.apk",
   "novedades": [
-    "Primera versión beta"
+    "Noticias y comunicados dentro de la app",
+    "Notificaciones en el teléfono",
+    "QR de donación con botón para guardarlo"
   ],
   "soporte": "activo",
   "mensaje": ""
