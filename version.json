@@ -1,11 +1,12 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minima": "1.0.0",
   "apk": "https://github.com/kevcalizaya/AuxiProDescargas/releases/latest/download/auxipro.apk",
   "novedades": [
-    "Noticias y comunicados dentro de la app",
-    "Notificaciones en el teléfono",
-    "QR de donación con botón para guardarlo"
+    "Número de noticias nuevas en el ícono de Noticias",
+    "Las noticias nuevas aparecen al abrir la app",
+    "Al tocar una notificación se abre la noticia",
+    "Las notificaciones se piden desde el inicio"
   ],
   "soporte": "activo",
   "mensaje": ""
